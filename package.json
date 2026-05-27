@@ -1,0 +1,16 @@
+{
+  "name": "deployment-assignment-(1)",
+  "version": "1.0.0",
+  "description": "Simple hosting control panel backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node deployment-assignment/server/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
